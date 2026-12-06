@@ -1,0 +1,25 @@
+START
+Ask the customer to enter the amount to send
+
+IF the amount is zero or negative
+  Display "Invalid transfer amount"
+
+ELSE
+   IF the amount is less than or equal to 100
+       FEE = 1 cedi
+  ELSE IF the amount is less than or equal to 1000
+       FEE = 5 cedis
+
+  ELSE
+       FEE = 10 cedis
+
+  END IF
+  calculate total amount = transfer amount + fee
+
+DISPLAY the transfer amount
+DISPLAY the transaction fee
+DISPLAY the total amount
+
+END IF
+STOP
+
