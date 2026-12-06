@@ -43,7 +43,8 @@ https://cedi-fee-compass.lovable.app
 
 ###### Reflection
 
-One thing I learned by building this website is how to make a code more user-friendly and interactive. Even though I still recognized the input validation, conditions and how the transaction fee is calculated, I also swapped the terminal for something more interactive. To ensure that the calculations were still the same, I tested both versions. Using AI, added things like input boxes and buttons to make the calculator more user-friendly. I believe individuals who often use mobile money would find this beneficial. I would adjust the transaction fees to be more accurate (to what mobile money actually charges) and make it even more accessible if I decided to share it with others.
+One thing I learned by building this website is how to make a code more user friendly and interactive. Even though I still recognized the input validation, conditions and how the transaction fee is calculated, I also swapped the terminal for something more interactive. To make sure that the calculations were still the same, I tested both versions. Using AI, added things like input boxes and buttons to make the calculator more user friendly. I think individuals who often use mobile money would find this helpful. I would adjust the transaction fees to be more accurate (to what mobile money actually charges) and make it even more accessible if I decided to share it with others.
+
 
 
 
